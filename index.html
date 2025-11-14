@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>外卖取餐柜号码统计工具</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- 标题区 -->
+    <header class="header">
+      <h1>外卖取餐柜号码统计工具</h1>
+    </header>
+
+    <!-- 操作区 -->
+    <div class="controls">
+      <button id="resetBtn" class="btn reset-btn">重置数据</button>
+      <button id="undoBtn" class="btn undo-btn" disabled>撤回</button>
+      <button id="exportBtn" class="btn export-btn">导出数据</button>
+    </div>
+
+    <!-- 统计信息区 -->
+    <div class="stats">
+      <div class="stat-item">
+        <span class="stat-label">总使用次数:</span>
+        <span id="totalUses" class="stat-value">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">最高频使用格子:</span>
+        <span id="mostUsed" class="stat-value">-</span>
+      </div>
+    </div>
+
+    <!-- 取餐柜矩阵区 -->
+    <div class="locker-grid" id="lockerGrid">
+      <!-- 格子将通过JavaScript动态生成 -->
+    </div>
+
+    <!-- 颜色图例 -->
+    <div class="color-legend">
+      <span class="legend-label">使用频率颜色参考:</span>
+      <div class="color-gradient">
+        <div class="color-step" style="background-color: var(--color-step-0);"></div>
+        <div class="color-step" style="background-color: var(--color-step-1);"></div>
+        <div class="color-step" style="background-color: var(--color-step-2);"></div>
+        <div class="color-step" style="background-color: var(--color-step-3);"></div>
+        <div class="color-step" style="background-color: var(--color-step-4);"></div>
+        <div class="color-step" style="background-color: var(--color-step-5);"></div>
+      </div>
+      <div class="legend-values">
+        <span>0次</span>
+        <span>1次</span>
+        <span>2次</span>
+        <span>3次</span>
+        <span>4次</span>
+        <span>5次+</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
